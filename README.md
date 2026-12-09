@@ -1,0 +1,69 @@
+# Nexlevr: AI Digital Marketing Tasks
+
+Create high-quality marketing creatives for **Nexlevr** using AI tools and the official brand assets provided.
+
+---
+
+## Step 1: Get the Assets
+
+Find all the Nexlevr assets (logos, images, videos, brand material) in this Drive folder:
+
+**https://drive.google.com/drive/folders/1wIeJQ9ccNKtN-mXvCjzG6E0jDtJh8OXC?usp=drive_link**
+
+> Use only the content from this folder as your source material.
+
+---
+
+## Step 2: Pick a Task
+
+### Task 1: AI-Generated Instagram Post
+- **Brief:** Design one scroll-stopping static post for Nexlevr.
+- **Deliverable:** 1 image (1080x1080, PNG/JPG) + caption + 5 relevant hashtags.
+
+### Task 2: AI-Powered Reel / Short Video Ad
+- **Brief:** Create a 15-30 second vertical video promoting Nexlevr, with AI voiceover or captions, music, and a clear call to action.
+- **Deliverable:** 1 MP4 (1080x1920).
+
+### Task 3: Ad Copy Set
+- **Brief:** Write 3 AI-assisted ad copy variations for Facebook/Instagram ads.
+- **Deliverable:** 1 doc or PDF containing headline, primary text, and CTA for each variation.
+
+### Task 4: Poster / Banner Creative
+- **Brief:** Create a promotional poster or web banner highlighting Nexlevr's key offering.
+- **Deliverable:** 1 high-resolution PNG/JPG.
+
+### Task 5: Carousel Post
+- **Brief:** Build a 5-7 slide carousel explaining what Nexlevr does and why it matters.
+- **Deliverable:** Individual slide images or a single PDF.
+
+---
+
+## Step 3: Submit Your Work
+
+Email your final creative to **nexlevrverify@gmail.com**
+
+**Email must include:**
+- [ ] Task name in the subject line
+- [ ] Final files attached (or a shareable link if files are large)
+- [ ] Your name and registered nexlevr.app username/email
+- [ ] A one-line note on which AI tools you used
+
+---
+
+## Judging Criteria
+
+| Criteria | What we look for |
+|---|---|
+| Creativity | Original, attention-grabbing ideas |
+| Brand consistency | Correct use of Nexlevr logo, colors, and assets |
+| Use of provided assets | Content sourced from the Drive folder |
+| Clarity of message | Easy to understand, clear call to action |
+| Visual quality | Clean, polished, professional finish |
+
+---
+
+## Rules
+
+- Use only the provided Nexlevr assets as source content.
+- Work must be original and created by you with AI tools.
+- Submissions that don't follow the format or email instructions may not be reviewed.
