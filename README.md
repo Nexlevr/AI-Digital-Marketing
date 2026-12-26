@@ -45,7 +45,7 @@ Email your final creative to **nexlevrverify@gmail.com**
 **Email must include:**
 - [ ] Task name in the subject line
 - [ ] Final files attached (or a shareable link if files are large)
-- [ ] Your name and registered nexlevr.app username/email
+- [ ] Your name and the email address you applied with
 - [ ] A one-line note on which AI tools you used
 
 ---
