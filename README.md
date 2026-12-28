@@ -1,10 +1,10 @@
-# Nexlevr: AI Digital Marketing Tasks
+<h1 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/ai-marketing-tasks.webp" alt="Nexlevr: AI Digital Marketing Tasks" width="100%"></h1>
 
 Create high-quality marketing creatives for **Nexlevr** using AI tools and the official brand assets provided.
 
 ---
 
-## Step 1: Get the Assets
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/18-money-and-crown.webp" height="44" align="absmiddle" alt=""> Step 1: Get the Assets
 
 Find all the Nexlevr assets (logos, images, videos, brand material) in this Drive folder:
 
@@ -14,7 +14,7 @@ Find all the Nexlevr assets (logos, images, videos, brand material) in this Driv
 
 ---
 
-## Step 2: Pick a Task
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/70-janeesh-you.webp" height="44" align="absmiddle" alt=""> Step 2: Pick a Task
 
 ### Task 1: AI-Generated Instagram Post
 - **Brief:** Design one scroll-stopping static post for Nexlevr.
@@ -38,7 +38,7 @@ Find all the Nexlevr assets (logos, images, videos, brand material) in this Driv
 
 ---
 
-## Step 3: Submit Your Work
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/12-rocket.webp" height="44" align="absmiddle" alt=""> Step 3: Submit Your Work
 
 Email your final creative to **nexlevrverify@gmail.com**
 
@@ -50,7 +50,7 @@ Email your final creative to **nexlevrverify@gmail.com**
 
 ---
 
-## Judging Criteria
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/20-trophy.webp" height="44" align="absmiddle" alt=""> Judging Criteria
 
 | Criteria | What we look for |
 |---|---|
