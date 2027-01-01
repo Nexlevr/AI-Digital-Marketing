@@ -40,13 +40,11 @@ Find all the Nexlevr assets (logos, images, videos, brand material) in this Driv
 
 ## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/12-rocket.webp" height="44" align="absmiddle" alt=""> Step 3: Submit Your Work
 
-Email your final creative to **nexlevrverify@gmail.com**
+Submit your work through [NexProof](https://nexproof.janeeshp.com). Paste each link into its matching quest and get a receipt number.
 
-**Email must include:**
-- [ ] Task name in the subject line
-- [ ] Final files attached (or a shareable link if files are large)
-- [ ] Your name and the email address you applied with
-- [ ] A one-line note on which AI tools you used
+The first time, use the same name and email as in your application form, choose your batch and domain, and set a 6-digit PIN.
+
+Submit every quest before your internship end date. If you miss it, apply again for next month; your finished tasks still count.
 
 ---
 
